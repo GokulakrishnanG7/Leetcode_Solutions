@@ -8,6 +8,7 @@ My leetcode solution and DSA practice
 | ------- |
 | [0001-two-sum](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0217-contains-duplicate) |
+| [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 ## Hash Table
 |  |
 | ------- |
@@ -17,6 +18,7 @@ My leetcode solution and DSA practice
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0217-contains-duplicate) |
+| [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 ## Math
 |  |
 | ------- |
