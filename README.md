@@ -26,6 +26,7 @@ My leetcode solution and DSA practice
 | ------- |
 | [0066-plus-one](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0189-rotate-array) |
+| [0292-nim-game](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0292-nim-game) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1323-maximum-69-number](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1323-maximum-69-number) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/2520-count-the-digits-that-divide-a-number) |
@@ -37,4 +38,24 @@ My leetcode solution and DSA practice
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0189-rotate-array) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
