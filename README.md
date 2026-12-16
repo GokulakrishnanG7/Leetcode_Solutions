@@ -7,6 +7,7 @@ My leetcode solution and DSA practice
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0001-two-sum) |
+| [0189-rotate-array](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0217-contains-duplicate) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 ## Hash Table
@@ -22,6 +23,7 @@ My leetcode solution and DSA practice
 ## Math
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0189-rotate-array) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1323-maximum-69-number](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1323-maximum-69-number) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/2520-count-the-digits-that-divide-a-number) |
@@ -29,4 +31,8 @@ My leetcode solution and DSA practice
 |  |
 | ------- |
 | [1323-maximum-69-number](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1323-maximum-69-number) |
+## Two Pointers
+|  |
+| ------- |
+| [0189-rotate-array](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0189-rotate-array) |
 <!---LeetCode Topics End-->
