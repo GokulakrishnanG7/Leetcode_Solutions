@@ -23,5 +23,10 @@ My leetcode solution and DSA practice
 |  |
 | ------- |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [1323-maximum-69-number](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1323-maximum-69-number) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/2520-count-the-digits-that-divide-a-number) |
+## Greedy
+|  |
+| ------- |
+| [1323-maximum-69-number](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1323-maximum-69-number) |
 <!---LeetCode Topics End-->
