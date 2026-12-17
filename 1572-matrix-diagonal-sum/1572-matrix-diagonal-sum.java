@@ -1,18 +1,18 @@
 class Solution {
     public int diagonalSum(int[][] mat) {
-        int p=0;
-        int s=0;
-        for(int i=0;i<mat.length;i++){
-            for(int j=0;j<mat[0].length;j++){
-                if(i==j){
-                    p+=mat[i][j];
-                }
-                if(i+j==mat.length-1 && i!=j){
-                    s+=mat[i][j];
-                }
+        int i=0;
+        int j=mat.length-1;
+        int sum=0;
+        while(i<mat.length && j>=0){
+            if(i==j){
+                sum+=mat[i][i];
             }
+            else{
+                sum+=mat[i][i]+mat[i][j];
+            }
+            i++;
+            j--;
         }
-        return p+s;
-
+        return sum;
     }
 }
