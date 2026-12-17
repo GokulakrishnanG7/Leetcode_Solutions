@@ -7,6 +7,7 @@ My leetcode solution and DSA practice
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0001-two-sum) |
+| [0048-rotate-image](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0189-rotate-array) |
@@ -26,6 +27,7 @@ My leetcode solution and DSA practice
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0189-rotate-array) |
 | [0292-nim-game](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0292-nim-game) |
@@ -63,6 +65,7 @@ My leetcode solution and DSA practice
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0054-spiral-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1572-matrix-diagonal-sum) |
 ## Simulation
