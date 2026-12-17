@@ -11,6 +11,7 @@ My leetcode solution and DSA practice
 | [0189-rotate-array](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0217-contains-duplicate) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
+| [1572-matrix-diagonal-sum](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1572-matrix-diagonal-sum) |
 ## Hash Table
 |  |
 | ------- |
@@ -58,4 +59,8 @@ My leetcode solution and DSA practice
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0292-nim-game) |
+## Matrix
+|  |
+| ------- |
+| [1572-matrix-diagonal-sum](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1572-matrix-diagonal-sum) |
 <!---LeetCode Topics End-->
