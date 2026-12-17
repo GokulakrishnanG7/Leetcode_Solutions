@@ -9,6 +9,7 @@ My leetcode solution and DSA practice
 | [0001-two-sum](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0001-two-sum) |
 | [0048-rotate-image](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0059-spiral-matrix-ii) |
 | [0066-plus-one](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0217-contains-duplicate) |
@@ -70,11 +71,13 @@ My leetcode solution and DSA practice
 | ------- |
 | [0048-rotate-image](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0059-spiral-matrix-ii) |
 | [1572-matrix-diagonal-sum](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1572-matrix-diagonal-sum) |
 ## Simulation
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0059-spiral-matrix-ii) |
 ## Number Theory
 |  |
 | ------- |
