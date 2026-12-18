@@ -50,6 +50,7 @@ My leetcode solution and DSA practice
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0189-rotate-array) |
+| [0876-middle-of-the-linked-list](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Brainteaser
 |  |
 | ------- |
@@ -89,4 +90,8 @@ My leetcode solution and DSA practice
 | ------- |
 | [2413-smallest-even-multiple](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/2413-smallest-even-multiple) |
 | [2614-prime-in-diagonal](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/2614-prime-in-diagonal) |
+## Linked List
+|  |
+| ------- |
+| [0876-middle-of-the-linked-list](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
