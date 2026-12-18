@@ -16,6 +16,7 @@ My leetcode solution and DSA practice
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1572-matrix-diagonal-sum](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1672-richest-customer-wealth) |
+| [2614-prime-in-diagonal](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/2614-prime-in-diagonal) |
 ## Hash Table
 |  |
 | ------- |
@@ -38,6 +39,7 @@ My leetcode solution and DSA practice
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2413-smallest-even-multiple](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/2413-smallest-even-multiple) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [2614-prime-in-diagonal](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/2614-prime-in-diagonal) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 ## Greedy
 |  |
@@ -75,6 +77,7 @@ My leetcode solution and DSA practice
 | [0059-spiral-matrix-ii](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0059-spiral-matrix-ii) |
 | [1572-matrix-diagonal-sum](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1672-richest-customer-wealth) |
+| [2614-prime-in-diagonal](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/2614-prime-in-diagonal) |
 ## Simulation
 |  |
 | ------- |
@@ -84,4 +87,5 @@ My leetcode solution and DSA practice
 |  |
 | ------- |
 | [2413-smallest-even-multiple](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/2413-smallest-even-multiple) |
+| [2614-prime-in-diagonal](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/2614-prime-in-diagonal) |
 <!---LeetCode Topics End-->
