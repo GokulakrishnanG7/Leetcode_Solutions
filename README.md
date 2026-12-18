@@ -30,6 +30,7 @@ My leetcode solution and DSA practice
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0189-rotate-array) |
