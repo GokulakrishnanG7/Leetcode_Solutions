@@ -43,6 +43,7 @@ My leetcode solution and DSA practice
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1323-maximum-69-number](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1323-maximum-69-number) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
+| [2119-a-number-after-a-double-reversal](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/2119-a-number-after-a-double-reversal) |
 | [2413-smallest-even-multiple](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/2413-smallest-even-multiple) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2614-prime-in-diagonal](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/2614-prime-in-diagonal) |
