@@ -35,6 +35,7 @@ My leetcode solution and DSA practice
 | [0066-plus-one](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0189-rotate-array) |
 | [0292-nim-game](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0292-nim-game) |
+| [0367-valid-perfect-square](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0367-valid-perfect-square) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1323-maximum-69-number](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1323-maximum-69-number) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
@@ -94,4 +95,8 @@ My leetcode solution and DSA practice
 |  |
 | ------- |
 | [0876-middle-of-the-linked-list](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0876-middle-of-the-linked-list) |
+## Binary Search
+|  |
+| ------- |
+| [0367-valid-perfect-square](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0367-valid-perfect-square) |
 <!---LeetCode Topics End-->
