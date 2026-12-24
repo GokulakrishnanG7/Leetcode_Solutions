@@ -11,6 +11,7 @@ My leetcode solution and DSA practice
 | [0054-spiral-matrix](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0059-spiral-matrix-ii) |
 | [0066-plus-one](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0066-plus-one) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0189-rotate-array](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0217-contains-duplicate) |
 | [0628-maximum-product-of-three-numbers](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0628-maximum-product-of-three-numbers) |
@@ -109,4 +110,8 @@ My leetcode solution and DSA practice
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0344-reverse-string) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
