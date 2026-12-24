@@ -43,6 +43,7 @@ My leetcode solution and DSA practice
 | [0628-maximum-product-of-three-numbers](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1323-maximum-69-number](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1323-maximum-69-number) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2119-a-number-after-a-double-reversal](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/2119-a-number-after-a-double-reversal) |
 | [2413-smallest-even-multiple](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/2413-smallest-even-multiple) |
@@ -114,4 +115,8 @@ My leetcode solution and DSA practice
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 <!---LeetCode Topics End-->
