@@ -56,6 +56,7 @@ My leetcode solution and DSA practice
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0189-rotate-array) |
+| [0344-reverse-string](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0344-reverse-string) |
 | [0876-middle-of-the-linked-list](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Brainteaser
 |  |
@@ -104,4 +105,8 @@ My leetcode solution and DSA practice
 |  |
 | ------- |
 | [0367-valid-perfect-square](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0367-valid-perfect-square) |
+## String
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
