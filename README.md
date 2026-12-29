@@ -53,6 +53,7 @@ My leetcode solution and DSA practice
 | [2614-prime-in-diagonal](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/2614-prime-in-diagonal) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3099-harshad-number](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/3099-harshad-number) |
+| [3959-check-good-integer](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/3959-check-good-integer) |
 ## Greedy
 |  |
 | ------- |
@@ -98,6 +99,7 @@ My leetcode solution and DSA practice
 | [0054-spiral-matrix](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0059-spiral-matrix-ii) |
 | [1688-count-of-matches-in-tournament](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/1688-count-of-matches-in-tournament) |
+| [3959-check-good-integer](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/3959-check-good-integer) |
 ## Number Theory
 |  |
 | ------- |
