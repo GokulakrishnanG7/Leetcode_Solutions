@@ -45,6 +45,7 @@ My leetcode solution and DSA practice
 | [0048-rotate-image](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0189-rotate-array) |
+| [0263-ugly-number](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0292-nim-game) |
 | [0367-valid-perfect-square](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0367-valid-perfect-square) |
 | [0507-perfect-number](https://github.com/GokulakrishnanG7/Leetcode_Solutions/tree/master/0507-perfect-number) |
